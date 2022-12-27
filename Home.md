@@ -1,7 +1,8 @@
 **[Wiki Home](https://github.com/KwangtaekJung/KwangtaekJung.github.io/wiki)**  
-- 예제 코드 다운로드
-  - https://github.com/Apress/def-guide-spring-batch
-  - https://github.com/AcornPublishing/definitive-spring-batch
+
+## 예제 코드 다운로드
+- https://github.com/Apress/def-guide-spring-batch
+- https://github.com/AcornPublishing/definitive-spring-batch
 
 # 목차
 
@@ -30,6 +31,8 @@
   - 스프링 배치 내려받기
 - Hello, World! 법칙
 - 잡 실행하기
+  - SpringBoot > JobLauncherCommandLineRunner > JobLauncher > Job > Step > Tasklet
+  - 메인 메서드에서 스프링 부트를 부트스트랩할 때 ApplicationContext가 생성되고, JobLauncherCommandLineRunner가 실행되며 Job이 수행된다.
 - 요약
 
 ## 3장. 예제 잡 애플리케이션
