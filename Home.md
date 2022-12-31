@@ -1,4 +1,4 @@
-### [Wiki Home](https://github.com/KwangtaekJung/KwangtaekJung.github.io/wiki)
+## [Wiki Home](https://github.com/KwangtaekJung/KwangtaekJung.github.io/wiki)
 
 ## 예제 코드 다운로드
 - https://github.com/Apress/def-guide-spring-batch
