@@ -62,7 +62,7 @@
     - Tasklet 인터페이스 직접 구현
   - 그 밖의 여러 다른 유형의 태스크릿 이해하기
     - CallableTaskletAdapter
-    - MethodInvokingTaskletAdapter `->사용자가 작성한 코드를 마치 태스크릿 스텝처럼 실행되도록 하는 것`
+    - MethodInvokingTaskletAdapter `->사용자가 작성한 코드(일반 POJO)를 마치 태스크릿 스텝처럼 실행되도록 하는 것`
     - SystemCommandTasklet
   - 스텝 플로우
 - 요약
