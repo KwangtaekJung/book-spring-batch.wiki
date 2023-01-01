@@ -67,6 +67,10 @@
     - 청크 기반 스텝
     - 스텝 리스너 (StepExecutionListener)
   - 스텝 플로우
+    - 플로우 외부화하기
+      - 스텝의 시퀀스를 독자적인 플로우로 만드는 방법
+      - Flow Step을 사용하는 방법
+      - Job 내에서 다른 Job을 호출하는 방법
 - 요약
 
 ## 5장. JobRepository와 메타데이터
