@@ -65,6 +65,7 @@
       - MethodInvokingTaskletAdapter `->사용자가 작성한 코드(일반 POJO)를 마치 태스크릿 스텝처럼 실행되도록 하는 것`
       - SystemCommandTasklet
     - 청크 기반 스텝
+    - 스텝 리스너 (StepExecutionListener)
   - 스텝 플로우
 - 요약
 
