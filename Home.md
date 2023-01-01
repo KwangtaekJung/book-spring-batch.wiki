@@ -31,8 +31,8 @@
   - 스프링 배치 내려받기
 - Hello, World! 법칙
 - 잡 실행하기
-  - `SpringBoot > JobLauncherCommandLineRunner > JobLauncher > Job > Step > Tasklet`
-  - `메인 메서드에서 스프링 부트를 부트스트랩할 때 ApplicationContext가 생성되고, JobLauncherCommandLineRunner가 실행되며 등록된 모든 Job이 수행된다.`
+  > SpringBoot > JobLauncherCommandLineRunner > JobLauncher > Job > Step > Tasklet  
+  > 메인 메서드에서 스프링 부트를 부트스트랩할 때 ApplicationContext가 생성되고, JobLauncherCommandLineRunner가 실행되며 등록된 모든 Job이 수행된다.
 - 요약
 
 ## 3장. 예제 잡 애플리케이션
@@ -75,20 +75,23 @@
 - 요약
 
 ## 5장. JobRepository와 메타데이터
-
-__JobRepository란?
-____관계형 데이터베이스 사용하기
-____인메모리 JobRepository
-__배치 인프라스트럭처 구성하기
-____BatchConfigurer 인터페이스
-____JobRepository 커스터마이징하기
-____TransactionManager 커스터마이징하기
-____JobExplorer 커스터마이징하기
-____JobLauncher 커스터마이징하기
-____데이터베이스 구성하기
-__잡 메타데이터 사용하기
-____JobExplorer
-__요약
+> 상태 관리는 대량 데이터 처리 시 중요하다.  
+> 잡의 상태 관리 기은 스프링 배치가 제공하는 주요 기능 가능 중 하나다.  
+- JobRepository란?
+  - 관계형 데이터베이스 사용하기
+  - 인메모리 JobRepository
+- 배치 인프라스트럭처 구성하기
+  - BatchConfigurer 인터페이스
+  - JobRepository 커스터마이징하기
+    > ApplicationContext에 두 개 이상의 데이터 소스가 존재하는 경우에 커스터마이징을 한다.  
+    > 예를 들어 업무 데이터 용도의 데이터 소스와 JobRepository 용도의 데이터 소스가 별도로 각각 존재하는 경우이다.
+  - TransactionManager 커스터마이징하기
+  - JobExplorer 커스터마이징하기
+  - JobLauncher 커스터마이징하기
+  - 데이터베이스 구성하기
+- 잡 메타데이터 사용하기
+  - JobExplorer
+- 요약
 
 ## 6장. 잡 실행하기
 
