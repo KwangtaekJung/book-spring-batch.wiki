@@ -94,55 +94,54 @@
 - 요약
 
 ## 6장. 잡 실행하기
-
-__스프링 부트로 배치 잡 시작시키기
-__REST 방식으로 잡 실행하기
-____쿼츠를 사용해 스케줄링하기
-__잡 중지하기
-____자연스러운 완료
-____프로그래밍적으로 중지하기
-____오류 처리
-__재시작 제어하기
-____잡의 재시작 방지하기
-____재시작 횟수를 제한하도록 구성하기
-____완료된 스텝을 재실행하기
-__요약
+- 스프링 부트로 배치 잡 시작시키기
+  > 스프링 부트가 ApplicationContext 내에 구성된 모든 CommandLineRunner를 실행할 때,  
+  > 클래스 패스에 spring-boot-starter-batch가 존재한다면  
+  > JobLauncherCommandLineRunner는 컨텍스트 내에서 찾아낸 모든 잡을 실행한다.
+- REST 방식으로 잡 실행하기
+  - 쿼츠를 사용해 스케줄링하기
+- 잡 중지하기
+  - 자연스러운 완료
+  - 프로그래밍적으로 중지하기
+  - 오류 처리
+- 재시작 제어하기
+  - 잡의 재시작 방지하기
+  - 재시작 횟수를 제한하도록 구성하기
+  - 완료된 스텝을 재실행하기
+- 요약
 
 ## 7장. ItemReader
-
-__ItemReader 인터페이스
-__파일 입력
-____플랫 파일
-____XML
-__JSON
-__데이터베이스 입력
-____JDBC
-____하이버네이트
-____JPA
-____저장 프로시저
-____스프링 데이터
-__기존 서비스
-__커스텀 입력
-__에러 처리
-____레코드 건너뛰기
-____잘못된 레코드 로그 남기기
-____입력이 없을 때의 처리
-__요약
+- ItemReader 인터페이스
+- 파일 입력
+  - 플랫 파일
+  - XML
+- JSON
+- 데이터베이스 입력
+  - JDBC
+  - 하이버네이트
+  - JPA
+  - 저장 프로시저
+  - 스프링 데이터
+- 기존 서비스
+- 커스텀 입력
+- 에러 처리
+  - 레코드 건너뛰기
+  - 잘못된 레코드 로그 남기기
+  - 입력이 없을 때의 처리
+- 요약
 
 ## 8장. ItemProcessor
-
-__ItemProcessor 소개
-__스프링 배치의 ItemProcessor 사용하기
-____ValidatingItemProcessor
-____ItemProcessorAdapter
-____ScriptItemProcessor
-____CompositeItemProcessor
-__ItemProcessor 직접 만들기
-____아이템 필터링하기
-__요약
+- ItemProcessor 소개
+- 스프링 배치의 ItemProcessor 사용하기
+  - ValidatingItemProcessor
+  - ItemProcessorAdapter
+  - ScriptItemProcessor
+  - CompositeItemProcessor
+- ItemProcessor 직접 만들기
+  - 아이템 필터링하기
+- 요약
 
 ## 9장. ItemWriter
-
 __ItemWriter 소개
 __파일 기반 ItemWriter
 ____FlatFileItemWriter
