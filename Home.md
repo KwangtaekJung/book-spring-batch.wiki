@@ -66,6 +66,8 @@
     > 최소 2~3개의 주요 컴포넌트(ItemReader, 필수는 아닌 ItemProcessor, ItemWriter)로 구성된다.  
     > 스프링 배치는 이러한 컴포넌트를 사용해 레코드를 청크 또는 레코드 그룹 단위로 처리한다.  
     > 각 청크는 자체 트랜잭션으로 실행되며, 처리에 실패했다면 마지막으로 성공한 트랜잭션 이후부터 다시 시작할 수 있다.  
+    > Reader와 Processor에서는 1건씩 다뤄지고, Writer에선 Chunk 단위로 처리된다는 것만 기억하시면 됩니다. (중요!!)
+      - 참고: [6. Spring Batch 가이드 - Chunk 지향 처리](https://jojoldu.tistory.com/331)
   - 스텝 구성
     - Tasklet 인터페이스 직접 구현
     - 그 밖의 여러 다른 유형의 태스크릿 이해하기
