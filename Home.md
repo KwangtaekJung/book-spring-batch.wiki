@@ -53,6 +53,9 @@
   - 잡의 생명주기 따라 가보기
 - 잡 구성하기
   - 잡의 기본 구성
+    - JobRepository를 위한 Database 설정 -> JDBC를 지원하는 어떠한 데이터베이스를 사용해도 무방하다.
+      - 방법1) application.properties에서 자동 구성되도록 설정: spring.batch.jdbc.initialize-schema=always
+      - 방법2) spring-batch-core에서 DB에 맞는 schema 파일 내용을 복사해서 DB에서 수동으로 테이블 생성하는 방법
   - 잡 파라미터
   - 잡 리스너 적용하기
   - ExecutionContext
@@ -84,8 +87,8 @@
 - 요약
 
 ## 5장. JobRepository와 메타데이터
-> 상태 관리는 대량 데이터 처리 시 중요하다.  
-> 잡의 상태 관리 기은 스프링 배치가 제공하는 주요 기능 가능 중 하나다.  
+> 상태 관리는 대량 데이터 처리 시 중요한데,  
+> 스프링 배치는 핵심 기능의 하나로 잡의 상태 관리 기능을 제공한다.  
 - JobRepository란?
   - 관계형 데이터베이스 사용하기
   - 인메모리 JobRepository
