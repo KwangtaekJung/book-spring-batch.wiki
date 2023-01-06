@@ -1,4 +1,6 @@
 ## [Wiki Home](https://github.com/KwangtaekJung/KwangtaekJung.github.io/wiki)
+## 스프링 배치 완벽 가이드 2/e
+- Michael T.Minella
 
 ## 예제 코드 다운로드
 - https://github.com/Apress/def-guide-spring-batch
