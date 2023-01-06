@@ -59,6 +59,8 @@
       - 방법1) application.properties에서 자동 구성되도록 설정: spring.batch.jdbc.initialize-schema=always
       - 방법2) spring-batch-core에서 DB에 맞는 schema 파일 내용을 복사해서 DB에서 수동으로 테이블 생성하는 방법
   - 잡 파라미터
+    - Program arguments
+    - spring.batch.job.names `=> Program arguments로 job.name이 넘오오면 해당 값과 일치하는 Job만 실행시킨다.`
   - 잡 리스너 적용하기
   - ExecutionContext
   - ExecutionContext 조작하기
