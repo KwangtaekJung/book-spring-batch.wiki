@@ -144,11 +144,11 @@
 - 커스텀 입력
 - 에러 처리
   - 레코드 건너뛰기
-    - skip(), skipLimit(), noSkip() 등의 메서드를 이용한다.
+    > skip(), skipLimit(), noSkip() 등의 메서드를 이용한다.
   - 잘못된 레코드 로그 남기기
-    - @OnReadError 애너테이션을 추가한 POJO를 사용하는 방법
+    > @OnReadError 애너테이션을 추가한 POJO를 사용하는 방법
   - 입력이 없을 때의 처리
-    - StepListener의 @AfterStep를 사용하는 방법
+    > StepListener의 @AfterStep를 사용하는 방법
 - 요약
 
 ## 8장. ItemProcessor
