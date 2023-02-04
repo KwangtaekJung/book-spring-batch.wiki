@@ -158,6 +158,9 @@
   - ItemProcessorAdapter
   - ScriptItemProcessor
   - CompositeItemProcessor
+    - ClassifierCompositeItemProcessor
+    > 구현체로 사용할 ItemProcessor를 선택한다.  
+    > 분류기의 classify 메서드는 입력 아이템을 받아들이고 해당 아이템을 처리할 적절한 ItemProcessor를 반환하도록 구현해야 한다.
 - ItemProcessor 직접 만들기
   - 아이템 필터링하기
 - 요약
