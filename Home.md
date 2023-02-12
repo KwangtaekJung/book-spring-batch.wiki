@@ -166,29 +166,31 @@
 - 요약
 
 ## 9장. ItemWriter
-__ItemWriter 소개
-__파일 기반 ItemWriter
-____FlatFileItemWriter
-____StaxEventItemWriter
-__데이터베이스 기반 ItemWriter
-____JdbcBatchItemWrite
-____HibernateItemWriter
-____JpaItemWriter
-__스프링 데이터의 ItemWriter
-____몽고DB
-____네오4j
-____피보탈 젬파이어와 아파치 지오드
-____리포지터리
-__그밖의 출력 방식을 위한 ItemWriter
-____ItemWriterAdapter
-____PropertyExtractingDelegatingItemWriter
-____JmsItemWriter
-____SimpleMailMessageItemWriter
-__여러 자원을 사용하는 ItemWriter
-____MultiResourceItemWriter
-____CompositeItemWriter
-____ClassifierCompositeItemWriter
-__요약
+- ItemWriter 소개
+> Step은 ItemReader를 사용해 각 아이템을 개별적으로 읽은 뒤 ItemProcessor에게 전달해 필요한 처리를 수행한다.  
+> 이러한 과정은 처리된 아이템 수가 하나의 청크를 완성할 때까지 계속된다.
+- 파일 기반 ItemWriter
+  - FlatFileItemWriter
+  - StaxEventItemWriter
+- 데이터베이스 기반 ItemWriter
+  - JdbcBatchItemWrite
+  - HibernateItemWriter
+  - JpaItemWriter
+- 스프링 데이터의 ItemWriter
+  - 몽고DB
+  - 네오4j
+  - 피보탈 젬파이어와 아파치 지오드
+  - 리포지터리
+- 그 밖의 출력 방식을 위한 ItemWriter
+  - ItemWriterAdapter
+  - PropertyExtractingDelegatingItemWriter
+  - JmsItemWriter
+  - SimpleMailMessageItemWriter
+- 여러 자원을 사용하는 ItemWriter
+  - MultiResourceItemWriter
+  - CompositeItemWriter
+  - ClassifierCompositeItemWriter
+- 요약
 
 ## 10장. 예제 애플리케이션
 
