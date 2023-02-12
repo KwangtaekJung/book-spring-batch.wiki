@@ -171,6 +171,7 @@
 > 이러한 과정은 처리된 아이템 수가 하나의 청크를 완성할 때까지 계속된다.
 - 파일 기반 ItemWriter
   - FlatFileItemWriter
+    - shouldDeleteIfEmpty, shouldDeleteIfExists
   - StaxEventItemWriter
 - 데이터베이스 기반 ItemWriter
   - JdbcBatchItemWrite
