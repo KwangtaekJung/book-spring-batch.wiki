@@ -175,6 +175,9 @@
   - StaxEventItemWriter
 - 데이터베이스 기반 ItemWriter
   - JdbcBatchItemWrite
+    > 데이터 한 건마다 SQL문을 한번씩 호출하는 대신 하나의 청크에 대한 모든 SQL문을 한 번에 실행하기 위해  
+    > PreparedStatement의 배치 업데이트 기능을 사용한다.
+    > 이렇게 하면 성능을 크게 향상 시킬 수 있으면서도 데이터 변경 실행을 현재 트랜잭션 내에서 할 수 있다. 
   - HibernateItemWriter
   - JpaItemWriter
 - 스프링 데이터의 ItemWriter
