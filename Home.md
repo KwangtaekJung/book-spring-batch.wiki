@@ -176,22 +176,24 @@
 - 데이터베이스 기반 ItemWriter
   - JdbcBatchItemWrite
     > 데이터 한 건마다 SQL문을 한번씩 호출하는 대신 하나의 청크에 대한 모든 SQL문을 한 번에 실행하기 위해  
-    > PreparedStatement의 배치 업데이트 기능을 사용한다.
+    > PreparedStatement의 배치 업데이트 기능을 사용한다.  
     > 이렇게 하면 성능을 크게 향상 시킬 수 있으면서도 데이터 변경 실행을 현재 트랜잭션 내에서 할 수 있다. 
   - HibernateItemWriter
   - JpaItemWriter
 - 스프링 데이터의 ItemWriter
   - 몽고DB
-    > 몽고DB는 고성능, 고확장성 데이터 저장소로 기업에게 매력적이다.
+    > 몽고DB는 고성능, 고확장성 데이터 저장소로 기업에게 매력적이다.  
     > 시장에서 가장 널리 사용되는 NoSQL 데이터 저장소일 수 있지만, 문서 저장 방식이 모든 사례에 적합한 것은 아니다.
   - 네오4j
     > 업계 최고의 그래프 데이터 베이스
   - 피보탈 젬파이어와 아파치 지오드
-    > 피보탈 젬파이어: 인메모리 데이터 그리드이며 핵심은 고성능 분산 HashMap이다.
+    > 피보탈 젬파이어: 인메모리 데이터 그리드이며 핵심은 고성능 분산 HashMap이다.  
     > 아파치 지오드: 젬파이어의 오픈소스 버전
   - 리포지터리
 - 그 밖의 출력 방식을 위한 ItemWriter
   - ItemWriterAdapter
+    > 기존 스프링 서비스를 ItemWriter로 사용하는 방법이다.  
+    > ItemWriterAdapter가 호출하는 메서드는 현재 스텝에서 처리 중인 타입의 아규먼트 단 하나만 받아들여야 한다.  
   - PropertyExtractingDelegatingItemWriter
   - JmsItemWriter
   - SimpleMailMessageItemWriter
