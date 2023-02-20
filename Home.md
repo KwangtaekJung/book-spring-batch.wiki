@@ -196,6 +196,7 @@
     > ItemWriterAdapter가 호출하는 메서드는 현재 스텝에서 처리 중인 타입의 아규먼트 단 하나만 받아들여야 한다.  
   - PropertyExtractingDelegatingItemWriter
   - JmsItemWriter
+    > JMS(Java Messaging Service)는 둘 이상의 엔드포인트 간에 통신하는 메시지향(message-oriented) 적인 방식이다.  
   - SimpleMailMessageItemWriter
 - 여러 자원을 사용하는 ItemWriter
   - MultiResourceItemWriter
