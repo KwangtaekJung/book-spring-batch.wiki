@@ -167,8 +167,8 @@
 
 ## 9장. ItemWriter
 - ItemWriter 소개
-> Step은 ItemReader를 사용해 각 아이템을 개별적으로 읽은 뒤 ItemProcessor에게 전달해 필요한 처리를 수행한다.  
-> 이러한 과정은 처리된 아이템 수가 하나의 청크를 완성할 때까지 계속된다.
+  > Step은 ItemReader를 사용해 각 아이템을 개별적으로 읽은 뒤 ItemProcessor에게 전달해 필요한 처리를 수행한다.  
+  > 이러한 과정은 처리된 아이템 수가 하나의 청크를 완성할 때까지 계속된다.
 - 파일 기반 ItemWriter
   - FlatFileItemWriter
     - shouldDeleteIfEmpty, shouldDeleteIfExists, append
@@ -182,13 +182,13 @@
   - JpaItemWriter
 - 스프링 데이터의 ItemWriter
   - 몽고DB
-  > 몽고DB는 고성능, 고확장성 데이터 저장소로 기업에게 매력적이다.
-  > 시장에서 가장 널리 사용되는 NoSQL 데이터 저장소일 수 있지만, 문서 저장 방식이 모든 사례에 적합한 것은 아니다.
+    > 몽고DB는 고성능, 고확장성 데이터 저장소로 기업에게 매력적이다.
+    > 시장에서 가장 널리 사용되는 NoSQL 데이터 저장소일 수 있지만, 문서 저장 방식이 모든 사례에 적합한 것은 아니다.
   - 네오4j
-  > 업계 최고의 그래프 데이터 베이스
+    > 업계 최고의 그래프 데이터 베이스
   - 피보탈 젬파이어와 아파치 지오드
-  > 피보탈 젬파이어: 인메모리 데이터 그리드이며 핵심은 고성능 분산 HashMap이다.
-  > 아파치 지오드: 젬파이어의 오픈소스 버전
+    > 피보탈 젬파이어: 인메모리 데이터 그리드이며 핵심은 고성능 분산 HashMap이다.
+    > 아파치 지오드: 젬파이어의 오픈소스 버전
   - 리포지터리
 - 그 밖의 출력 방식을 위한 ItemWriter
   - ItemWriterAdapter
