@@ -250,6 +250,8 @@
     - FlowBuilder의 split 메서드를 사용한다.
     - split 메서드는 TaskExecutor를 아규먼트로 받아서 SplitBuilder를 반환한다.
   - AsyncItemProcessor와 AsyncItemWriter
+    - 배치 처리의 병목이 될 가능성이 높은 ItemProcessor 부분만 병렬 처리하는 방식이다.
+    - ItemProcessor의 실행 결과로써 Future가 ItemWriter로 전달되므로 AsyncIntemProcessor과 AsyncItemWriter를 함께 사용해야 한다.
   - 파티셔닝
   - 원격 청킹
 - 요약
