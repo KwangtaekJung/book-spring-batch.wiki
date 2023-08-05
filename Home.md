@@ -244,8 +244,10 @@
     - Memory 프로 파일
 - 잡 확장하기
   - 다중 스레드 스텝
+    - Job의 각 Step 내에서 아이템의 청크를 병렬로 처리하는 기
   - 병렬 스텝
   - 병렬 스텝 구성하기
+    - FlowBuilder의 split 메서드를 사용한다.
   - AsyncItemProcessor와 AsyncItemWriter
   - 파티셔닝
   - 원격 청킹
