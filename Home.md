@@ -248,6 +248,7 @@
   - 병렬 스텝
   - 병렬 스텝 구성하기
     - FlowBuilder의 split 메서드를 사용한다.
+    - split 메서드는 TaskExecutor를 아규먼트로 받아서 SplitBuilder를 반환한다.
   - AsyncItemProcessor와 AsyncItemWriter
   - 파티셔닝
   - 원격 청킹
