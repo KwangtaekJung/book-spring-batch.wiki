@@ -118,12 +118,22 @@
   - 쿼츠를 사용해 스케줄링하기
 - 잡 중지하기
   - 자연스러운 완료
+    - COMPLETED BatchStatus로 Job이 완료되면 동일한 JobParameter를 사용해 새로운 JobInstance를 다시 생성할 수 없다.
+    - 매일 실행해야 하는 Job은 타임스탬프를 파라미터로 추가하는 JobParametersIncrementer 구현체를 개발하는 것이 바람직하다.
   - 프로그래밍적으로 중지하기
+    - 중지 프랜지션 사용하기
+      - AtterStep 메서드에서 ExitStatus.STOPPED를 반환한다.
+    - StepExecution을 사용해 중지하기
+      - BeforeStep에서 StepExection.setTerminatorOnly() 메서드를 호출한다.
   - 오류 처리
 - 재시작 제어하기
   - 잡의 재시작 방지하기
+    - preventRestart()
   - 재시작 횟수를 제한하도록 구성하기
+    - startLimit
   - 완료된 스텝을 재실행하기
+    - COMPLETED된 Job을 재실행하는 방법은 없다. 하지만 Step은 가능하다.
+    - StepBuilder의 allowStartIfComplete() 사용한다.
 - 요약
 
 ## 7장. ItemReader
